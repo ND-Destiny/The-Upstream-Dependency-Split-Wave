@@ -1,0 +1,9 @@
+{
+  "default_split_percent": 10.0,
+  "drips_api_url": "https://api.drips.network",
+  "custom_splits": {
+    "react": 15.0,
+    "express": 8.0
+  },
+  "excluded_dependencies": ["@types/*", "typescript", "eslint*"]
+}
